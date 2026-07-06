@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YenkiEuro — Vêtements de rue, tissés en Europe</title>
+<meta name="description" content="YenkiEuro, marque de tshirts. Découvre nos drops, collections limitées inspirées de la rue et du foot européen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="#top" class="logo">YENKI<span class="logo-dot">°</span>EURO</a>
+  <nav class="main-nav">
+    <a href="#collections">Collections</a>
+    <a href="#histoire">Histoire</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="header-right">
+    <div class="drop-counter tag-chip">
+      <span id="drop-count">0</span>&nbsp;drops sortis
+    </div>
+    <button type="button" id="cart-button" class="cart-button" aria-haspopup="true" aria-controls="cart-drawer">
+      Panier <span class="cart-count-badge" id="cart-count">0</span>
+    </button>
+  </div>
+</header>
+
+<div id="cart-overlay" class="cart-overlay"></div>
+
+<aside id="cart-drawer" class="cart-drawer" aria-label="Panier">
+  <div class="cart-drawer-head">
+    <h2>Ton panier</h2>
+    <button type="button" id="cart-close" class="cart-close" aria-label="Fermer le panier">✕</button>
+  </div>
+
+  <p id="cart-empty" class="cart-empty">Ton panier est vide pour l'instant.</p>
+  <ul id="cart-items" class="cart-items"></ul>
+
+  <div class="cart-drawer-foot">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cart-total">0.00€</span>
+    </div>
+    <p class="cart-note">
+      Paiement pas encore disponible directement sur le site : ta commande
+      est envoyée à YenkiEuro par WhatsApp ou email pour être confirmée.
+    </p>
+    <button type="button" id="checkout-whatsapp" class="btn btn-primary btn-full">Commander par WhatsApp</button>
+    <button type="button" id="checkout-email" class="btn btn-ghost btn-full">Commander par email</button>
+  </div>
+</aside>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">MARQUE DE TSHIRTS — EUROPE</p>
+      <h1>DES TSHIRTS<br>QUI TIENNENT<br>LA RUE.</h1>
+      <p class="hero-lede">
+        YenkiEuro habille la rue européenne : coupes brutes, matières lourdes,
+        éditions limitées. Chaque drop porte un numéro. Chaque pièce, une histoire.
+      </p>
+      <div class="hero-actions">
+        <a href="#collections" class="btn btn-primary">Voir les collections</a>
+        <a href="#contact" class="btn btn-ghost">Nous suivre</a>
+      </div>
+    </div>
+
+    <div class="hero-tag" aria-hidden="true">
+      <div class="care-tag">
+        <div class="care-tag-hole"></div>
+        <p class="care-tag-title">YENKIEURO</p>
+        <p class="care-tag-line">RÉF° BRAND-000</p>
+        <p class="care-tag-line">TAILLE : UNIQUE FIT EU</p>
+        <p class="care-tag-line">100% RUE — 0% COMPROMIS</p>
+        <p class="care-tag-line">TISSÉ EN EUROPE</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="collections" class="collections">
+    <div class="section-head">
+      <p class="eyebrow">LE RAYON</p>
+      <h2>Les collections</h2>
+      <p class="section-lede">
+        Une nouvelle rangée apparaît ici automatiquement dès qu'un drop est ajouté
+        dans le fichier <code>products.js</code>.
+      </p>
+    </div>
+    <div id="collections-container"><!-- généré automatiquement par script.js --></div>
+  </section>
+
+  <section id="histoire" class="about">
+    <div class="section-head">
+      <p class="eyebrow">L'ÉTIQUETTE</p>
+      <h2>Notre histoire</h2>
+    </div>
+    <p>
+      YenkiEuro est née d'un constat simple : la rue européenne a son propre style,
+      entre survêtements de foot, tissus lourds et logos brodés à la va-vite sous
+      un lampadaire. On a voulu une marque qui porte ça fièrement, sans le lisser.
+    </p>
+    <p>
+      Chaque collection est numérotée comme un match : un drop, une date, une
+      quantité limitée. Une fois le stock d'un drop épuisé, il ne revient pas —
+      seule la suivante peut le remplacer.
+    </p>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="section-head">
+      <p class="eyebrow">RESTE DANS LE COUP</p>
+      <h2>Nous suivre / commander</h2>
+    </div>
+    <p class="section-lede">
+      Une question sur une commande, une taille, un délai ? Écris-nous
+      directement, on répond vite.
+    </p>
+    <div class="contact-actions">
+      <a href="mailto:contact@yenkieuro.com" class="btn btn-primary">contact@yenkieuro.com</a>
+      <a href="https://instagram.com/" target="_blank" rel="noopener" class="btn btn-ghost">Instagram</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>YENKI<span class="logo-dot">°</span>EURO</span>
+  <span>&copy; <span id="year"></span> — Fait pour la rue, pensé en Europe.</span>
+</footer>
+
+<script src="products.js"></script>
+<script src="cart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
